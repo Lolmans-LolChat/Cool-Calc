@@ -13,7 +13,7 @@ A simple calculator app made with Python.
 ## 📥 Download
 
 1. Open the repository files.
-2. Download `LabeeqsCoolCalc.exe`.
+2. Download `CoolCalc.exe`.
 3. Double-click the EXE to launch Cool Calc.
 
 ## 🐍 Run from Python
