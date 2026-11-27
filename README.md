@@ -19,7 +19,7 @@ A simple calculator app made with Python.
 ## 🐍 Run from Python
 
 1. Install Python.
-2. Download `Labeeqs_Cool_Calc.pyw`.
+2. Download `CoolCalc.pyw`.
 3. Double-click the file.
 
 ## 🛠️ Built With
